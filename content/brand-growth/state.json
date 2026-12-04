@@ -1,18 +1,18 @@
 {
   "status": "idle",
   "paused": false,
-  "lastRunAt": "2026-12-03T06:32:36.030Z",
+  "lastRunAt": "2026-12-04T06:32:37.099Z",
   "runningSince": null,
-  "nextScheduledRunAt": "2026-12-04T06:32:36.030Z",
+  "nextScheduledRunAt": "2026-12-05T06:32:37.099Z",
   "safeRetryCount": 0,
   "safeRetryLimit": 3,
   "latestReport": {
     "targetDomain": "https://firstread.co.uk/",
     "primaryBrandKeyword": "firstread",
-    "generatedAt": "2026-12-03T06:31:53.013Z",
+    "generatedAt": "2026-12-04T06:31:53.011Z",
     "dateRange": {
-      "startDate": "2026-11-05",
-      "endDate": "2026-12-02"
+      "startDate": "2026-11-06",
+      "endDate": "2026-12-03"
     },
     "exactBrand": null,
     "variations": [
@@ -514,30 +514,30 @@
     "comparison28d": {
       "clicks": {
         "current": 4,
-        "previous": 888,
-        "absoluteChange": -884,
-        "percentageChange": -99.55,
+        "previous": 807,
+        "absoluteChange": -803,
+        "percentageChange": -99.5,
         "trend": "declining"
       },
       "impressions": {
         "current": 170,
-        "previous": 1481,
-        "absoluteChange": -1311,
-        "percentageChange": -88.52,
+        "previous": 1386,
+        "absoluteChange": -1216,
+        "percentageChange": -87.73,
         "trend": "declining"
       },
       "ctr": {
         "current": 0.0235,
-        "previous": 0.5996,
-        "absoluteChange": -0.5761,
-        "percentageChange": -96.08,
+        "previous": 0.5823,
+        "absoluteChange": -0.5588,
+        "percentageChange": -95.96,
         "trend": "declining"
       },
       "position": {
         "current": 11.63,
-        "previous": 4.48,
-        "absoluteChange": 7.15,
-        "percentageChange": 159.6,
+        "previous": 4.61,
+        "absoluteChange": 7.02,
+        "percentageChange": 152.28,
         "trend": "declining"
       }
     },
@@ -550,43 +550,43 @@
     },
     "alerts": [
       {
-        "id": "alert-imp-decline-1796279514013",
+        "id": "alert-imp-decline-1796365914254",
         "severity": "critical",
         "type": "declining_impressions",
         "title": "Declining Brand Impressions",
-        "description": "Branded search impressions dropped 88.5% compared to the prior 28-day window (170 vs 1481).",
+        "description": "Branded search impressions dropped 87.7% compared to the prior 28-day window (170 vs 1386).",
         "metric": "impressions",
         "currentValue": 170,
-        "previousValue": 1481,
+        "previousValue": 1386,
         "recommendation": "Verify homepage indexing status, sitemap freshness, and schema markup to restore brand search appearance.",
-        "detectedAt": "2026-12-03T06:31:54.013Z"
+        "detectedAt": "2026-12-04T06:31:54.254Z"
       },
       {
-        "id": "alert-clicks-decline-1796279514013",
+        "id": "alert-clicks-decline-1796365914254",
         "severity": "critical",
         "type": "declining_clicks",
         "title": "Declining Brand Clicks",
-        "description": "Branded search clicks declined 99.5% (4 vs 888).",
+        "description": "Branded search clicks declined 99.5% (4 vs 807).",
         "metric": "clicks",
         "currentValue": 4,
-        "previousValue": 888,
+        "previousValue": 807,
         "recommendation": "Check whether third-party or sub-page results are cannibalising clicks away from the homepage.",
-        "detectedAt": "2026-12-03T06:31:54.013Z"
+        "detectedAt": "2026-12-04T06:31:54.254Z"
       },
       {
-        "id": "alert-pos-deterioration-1796279514013",
+        "id": "alert-pos-deterioration-1796365914254",
         "severity": "critical",
         "type": "ranking_deterioration",
         "title": "Brand Ranking Deterioration",
         "description": "Average branded search position is 11.6 (expected top position 1.0 - 2.0).",
         "metric": "position",
         "currentValue": 11.63,
-        "previousValue": 4.48,
+        "previousValue": 4.61,
         "recommendation": "Inspect brand entity signals, homepage canonical declaration, and robots.txt accessibility.",
-        "detectedAt": "2026-12-03T06:31:54.013Z"
+        "detectedAt": "2026-12-04T06:31:54.254Z"
       },
       {
-        "id": "alert-low-ctr-1796279514013",
+        "id": "alert-low-ctr-1796365914254",
         "severity": "warning",
         "type": "low_ctr",
         "title": "Low Branded CTR",
@@ -594,7 +594,7 @@
         "metric": "ctr",
         "currentValue": "2.4%",
         "recommendation": "Review SERP snippet appearance in Google Search Console to confirm title and description relevance.",
-        "detectedAt": "2026-12-03T06:31:54.013Z"
+        "detectedAt": "2026-12-04T06:31:54.254Z"
       }
     ],
     "topDomainQueries": [
@@ -609,10 +609,10 @@
       {
         "query": "mollie benedict",
         "page": "https://firstread.co.uk/mollie-benedict/",
-        "clicks": 3,
-        "impressions": 1233,
-        "ctr": 0.0024330900243309003,
-        "position": 1.0324412003244121
+        "clicks": 2,
+        "impressions": 1138,
+        "ctr": 0.0017574692442882249,
+        "position": 1.0351493848857645
       },
       {
         "query": "site:firstread.co.uk",
@@ -909,14 +909,6 @@
         "impressions": 1,
         "ctr": 0,
         "position": 2
-      },
-      {
-        "query": "does upwork give free connects every month",
-        "page": "https://firstread.co.uk/upwork-promo-code/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 76
       },
       {
         "query": "elite backpack",
@@ -1397,6 +1389,14 @@
         "impressions": 1,
         "ctr": 0,
         "position": 4
+      },
+      {
+        "query": "start @rivenisnet",
+        "page": "https://firstread.co.uk/ywmlfz-48w-cordless/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
       }
     ],
     "strikingDistanceQueries": [
@@ -1735,7 +1735,7 @@
     ],
     "velocityBreakouts": [],
     "clickDeficit": {
-      "estimatedLostClicksMonth": 629,
+      "estimatedLostClicksMonth": 619,
       "highImpressionLowCtrQueriesCount": 10
     },
     "snippetPacks": [
@@ -1810,33 +1810,33 @@
   },
   "latestGa4Correlation": {
     "period": {
-      "startDate": "2026-11-05",
-      "endDate": "2026-12-02"
+      "startDate": "2026-11-06",
+      "endDate": "2026-12-03"
     },
-    "totalOrganicSessions": 59,
-    "totalOrganicUsers": 57,
-    "totalOrganicPageviews": 80,
-    "averageEngagementRate": 0.3559,
+    "totalOrganicSessions": 56,
+    "totalOrganicUsers": 54,
+    "totalOrganicPageviews": 76,
+    "averageEngagementRate": 0.3214,
     "homepageOrganicSessions": 1,
-    "homepageShareOfOrganic": 1.7,
-    "nonHomepageOrganicSessions": 58,
+    "homepageShareOfOrganic": 1.8,
+    "nonHomepageOrganicSessions": 55,
     "correlatedGscBrandClicks": 4,
     "brandToOrganicHomepageRatio": 4,
     "landingPages": [
       {
         "landingPage": "/monkey-app-leaks",
-        "sessions": 31,
-        "pageviews": 37,
-        "users": 30,
-        "engagementRate": 0.2581,
+        "sessions": 30,
+        "pageviews": 35,
+        "users": 29,
+        "engagementRate": 0.2333,
         "isHomepage": false
       },
       {
         "landingPage": "/mollie-benedict",
-        "sessions": 6,
-        "pageviews": 6,
-        "users": 6,
-        "engagementRate": 0.5,
+        "sessions": 4,
+        "pageviews": 4,
+        "users": 4,
+        "engagementRate": 0.25,
         "isHomepage": false
       },
       {
@@ -1979,7 +1979,7 @@
   },
   "homepageInspection": {
     "url": "https://firstread.co.uk/",
-    "inspectedAt": "2026-12-03T06:31:58.172Z",
+    "inspectedAt": "2026-12-04T06:31:59.219Z",
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
     "robotsTxtState": "ALLOWED",
@@ -1997,7 +1997,7 @@
   "recentInspections": [
     {
       "url": "https://firstread.co.uk/",
-      "inspectedAt": "2026-12-03T06:31:58.172Z",
+      "inspectedAt": "2026-12-04T06:31:59.219Z",
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "robotsTxtState": "ALLOWED",
@@ -2014,7 +2014,7 @@
     },
     {
       "url": "https://firstread.co.uk/simpler-or-more-simple/",
-      "inspectedAt": "2026-12-03T06:32:04.540Z",
+      "inspectedAt": "2026-12-04T06:32:05.563Z",
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "robotsTxtState": "ALLOWED",
@@ -2031,7 +2031,7 @@
     },
     {
       "url": "https://firstread.co.uk/start-rivenisnet/",
-      "inspectedAt": "2026-12-03T06:32:10.965Z",
+      "inspectedAt": "2026-12-04T06:32:11.946Z",
       "verdict": "NEUTRAL",
       "coverageState": "Discovered - currently not indexed",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2047,7 +2047,7 @@
     },
     {
       "url": "https://firstread.co.uk/backpacking-advice-cwbiancavoyage/",
-      "inspectedAt": "2026-12-03T06:32:17.453Z",
+      "inspectedAt": "2026-12-04T06:32:18.389Z",
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "robotsTxtState": "ALLOWED",
@@ -2064,7 +2064,7 @@
     },
     {
       "url": "https://firstread.co.uk/tate-mcrae-tour/",
-      "inspectedAt": "2026-12-03T06:32:23.840Z",
+      "inspectedAt": "2026-12-04T06:32:24.717Z",
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "robotsTxtState": "ALLOWED",
@@ -2120,6 +2120,271 @@
   },
   "discoveryIssues": [],
   "executionHistory": [
+    {
+      "id": "exec-1796365912667",
+      "startedAt": "2026-12-04T06:31:52.667Z",
+      "completedAt": "2026-12-04T06:32:37.099Z",
+      "durationMs": 44432,
+      "status": "success",
+      "actionsExecuted": [
+        {
+          "id": "act-latency-1796365916762",
+          "timestamp": "2026-12-04T06:31:56.762Z",
+          "actionType": "latency_audit",
+          "target": "https://firstread.co.uk/",
+          "status": "success",
+          "details": "Crawl response latency: 16ms (Optimal (<400ms) — Googlebot crawl budget prioritized). HTTP 200",
+          "reason": "Autonomous crawl budget latency check for Googlebot."
+        },
+        {
+          "id": "act-sitemap-reconcile-1796365918558",
+          "timestamp": "2026-12-04T06:31:58.558Z",
+          "actionType": "sitemap_audit",
+          "target": "https://firstread.co.uk/post-sitemap.xml",
+          "status": "failed",
+          "details": "Sitemap coverage: 40% (136/343 posts indexed). Missing: 207",
+          "reason": "Autonomous verification of XML sitemap sync against WordPress published posts."
+        },
+        {
+          "id": "act-index-pub-1796365919169",
+          "timestamp": "2026-12-04T06:31:59.169Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/",
+          "status": "success",
+          "details": "Google Indexing API accepted notification for \"https://firstread.co.uk/\" (URL_UPDATED).",
+          "reason": "Autonomous Google Indexing API notification to accelerate brand visibility for \"firstread\"."
+        },
+        {
+          "id": "act-sitemap-skip-1796365919170",
+          "timestamp": "2026-12-04T06:31:58.935Z",
+          "actionType": "sitemap_submit",
+          "target": "https://firstread.co.uk/sitemap_index.xml",
+          "status": "skipped",
+          "details": "Sitemap already submitted and active in GSC with no reported errors; repeated submission omitted to prevent API spam.",
+          "reason": "No sitemap changes detected."
+        },
+        {
+          "id": "act-ping-1796365919201",
+          "timestamp": "2026-12-04T06:31:59.201Z",
+          "actionType": "sitemap_ping",
+          "target": "https://firstread.co.uk/sitemap_index.xml",
+          "status": "success",
+          "details": "Google sitemap ping endpoint is retired by Google (HTTP 404); sitemap is actively managed via Google Search Console API.",
+          "reason": "Autonomous crawler ping for updated sitemap."
+        },
+        {
+          "id": "act-schema-1796365919219",
+          "timestamp": "2026-12-04T06:31:59.219Z",
+          "actionType": "audit_schema",
+          "target": "https://firstread.co.uk/",
+          "status": "success",
+          "details": "Brand schema verified: Organization (Firstread), WebSite, and SearchAction intact.",
+          "reason": "Autonomous verification of brand knowledge graph schema for \"firstread\"."
+        },
+        {
+          "id": "act-inspect-1796365925385-dvc6",
+          "timestamp": "2026-12-04T06:32:05.385Z",
+          "actionType": "inspect_homepage",
+          "target": "https://firstread.co.uk/",
+          "status": "success",
+          "details": "Google Inspection: verdict=PASS, state=\"Submitted and indexed\", robots=ALLOWED",
+          "reason": "Autonomous URL indexing inspection."
+        },
+        {
+          "id": "act-index-pub-1796365925563-h9wq",
+          "timestamp": "2026-12-04T06:32:05.563Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/simpler-or-more-simple/",
+          "status": "success",
+          "details": "Google Indexing API accepted notification for \"https://firstread.co.uk/simpler-or-more-simple/\" (URL_UPDATED).",
+          "reason": "Automated Google Indexing API notification to accelerate search visibility for recent article."
+        },
+        {
+          "id": "act-inspect-1796365931726-tj1g",
+          "timestamp": "2026-12-04T06:32:11.726Z",
+          "actionType": "inspect_url",
+          "target": "https://firstread.co.uk/simpler-or-more-simple/",
+          "status": "success",
+          "details": "Google Inspection: verdict=PASS, state=\"Submitted and indexed\", robots=ALLOWED",
+          "reason": "Autonomous URL indexing inspection."
+        },
+        {
+          "id": "act-index-pub-1796365931946-8i7o",
+          "timestamp": "2026-12-04T06:32:11.946Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/start-rivenisnet/",
+          "status": "success",
+          "details": "Google Indexing API accepted notification for \"https://firstread.co.uk/start-rivenisnet/\" (URL_UPDATED).",
+          "reason": "Automated Google Indexing API notification to accelerate search visibility for recent article."
+        },
+        {
+          "id": "act-inspect-1796365938107-nnan",
+          "timestamp": "2026-12-04T06:32:18.107Z",
+          "actionType": "inspect_url",
+          "target": "https://firstread.co.uk/start-rivenisnet/",
+          "status": "success",
+          "details": "Google Inspection: verdict=NEUTRAL, state=\"Discovered - currently not indexed\", robots=ROBOTS_TXT_STATE_UNSPECIFIED",
+          "reason": "Autonomous URL indexing inspection."
+        },
+        {
+          "id": "act-recheck-1796365938295-lywg",
+          "timestamp": "2026-12-04T06:32:18.295Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/start-rivenisnet/",
+          "status": "success",
+          "details": "Reactive indexing requested because status was \"Discovered - currently not indexed\". Response: Google Indexing API accepted notification for \"https://firstread.co.uk/start-rivenisnet/\" (URL_UPDATED).",
+          "reason": "Autonomous re-indexing request for unindexed brand URL."
+        },
+        {
+          "id": "act-index-pub-1796365938389-osq6",
+          "timestamp": "2026-12-04T06:32:18.389Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/backpacking-advice-cwbiancavoyage/",
+          "status": "success",
+          "details": "Google Indexing API accepted notification for \"https://firstread.co.uk/backpacking-advice-cwbiancavoyage/\" (URL_UPDATED).",
+          "reason": "Automated Google Indexing API notification to accelerate search visibility for recent article."
+        },
+        {
+          "id": "act-inspect-1796365944519-799t",
+          "timestamp": "2026-12-04T06:32:24.519Z",
+          "actionType": "inspect_url",
+          "target": "https://firstread.co.uk/backpacking-advice-cwbiancavoyage/",
+          "status": "success",
+          "details": "Google Inspection: verdict=PASS, state=\"Submitted and indexed\", robots=ALLOWED",
+          "reason": "Autonomous URL indexing inspection."
+        },
+        {
+          "id": "act-index-pub-1796365944717-0sca",
+          "timestamp": "2026-12-04T06:32:24.717Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/tate-mcrae-tour/",
+          "status": "success",
+          "details": "Google Indexing API accepted notification for \"https://firstread.co.uk/tate-mcrae-tour/\" (URL_UPDATED).",
+          "reason": "Automated Google Indexing API notification to accelerate search visibility for recent article."
+        },
+        {
+          "id": "act-inspect-1796365950846-3nfr",
+          "timestamp": "2026-12-04T06:32:30.846Z",
+          "actionType": "inspect_url",
+          "target": "https://firstread.co.uk/tate-mcrae-tour/",
+          "status": "success",
+          "details": "Google Inspection: verdict=PASS, state=\"Submitted and indexed\", robots=ALLOWED",
+          "reason": "Autonomous URL indexing inspection."
+        },
+        {
+          "id": "act-reroute-1796365951943-btau",
+          "timestamp": "2026-12-04T06:32:31.943Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/start-rivenisnet/",
+          "status": "success",
+          "details": "Auto-matched query to dedicated article. Pushed https://firstread.co.uk/start-rivenisnet/ to Google Indexing API to replace homepage snippet.",
+          "reason": "Autonomous CTR boost: Rerouting query \"start @rivenisnet\" (2925 imp) from homepage to dedicated article."
+        },
+        {
+          "id": "act-reroute-1796365951943-me60",
+          "timestamp": "2026-12-04T06:32:31.943Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/which-sarah-j-maas-series-to-read-first/",
+          "status": "success",
+          "details": "Auto-matched query to dedicated article. Pushed https://firstread.co.uk/which-sarah-j-maas-series-to-read-first/ to Google Indexing API to replace homepage snippet.",
+          "reason": "Autonomous CTR boost: Rerouting query \"the big read\" (1 imp) from homepage to dedicated article."
+        },
+        {
+          "id": "act-striking-1796365952051-pwaw",
+          "timestamp": "2026-12-04T06:32:32.051Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/echostreamhub/",
+          "status": "success",
+          "details": "Pushed top striking-distance URL to Google Indexing API for query \"site:firstread.co.uk\" (pos 4.1, 12 imp, potential score 131).",
+          "reason": "Autonomous rank & CTR boost: Accelerating striking-distance query \"site:firstread.co.uk\" into Top 3."
+        },
+        {
+          "id": "act-striking-1796365952165-sh83",
+          "timestamp": "2026-12-04T06:32:32.165Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/totalsportek/",
+          "status": "success",
+          "details": "Pushed top striking-distance URL to Google Indexing API for query \"site:firstread.co.uk\" (pos 5.1, 12 imp, potential score 119).",
+          "reason": "Autonomous rank & CTR boost: Accelerating striking-distance query \"site:firstread.co.uk\" into Top 3."
+        },
+        {
+          "id": "act-striking-1796365952274-zqtc",
+          "timestamp": "2026-12-04T06:32:32.274Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/cdiphone/",
+          "status": "success",
+          "details": "Pushed top striking-distance URL to Google Indexing API for query \"site:firstread.co.uk\" (pos 6.1, 12 imp, potential score 107).",
+          "reason": "Autonomous rank & CTR boost: Accelerating striking-distance query \"site:firstread.co.uk\" into Top 3."
+        },
+        {
+          "id": "act-striking-1796365952396-rd6l",
+          "timestamp": "2026-12-04T06:32:32.396Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/jyokyo/",
+          "status": "success",
+          "details": "Pushed top striking-distance URL to Google Indexing API for query \"site:firstread.co.uk\" (pos 7.3, 12 imp, potential score 93).",
+          "reason": "Autonomous rank & CTR boost: Accelerating striking-distance query \"site:firstread.co.uk\" into Top 3."
+        },
+        {
+          "id": "act-striking-1796365952509-xwo0",
+          "timestamp": "2026-12-04T06:32:32.509Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/onionplay/",
+          "status": "success",
+          "details": "Pushed top striking-distance URL to Google Indexing API for query \"site:firstread.co.uk\" (pos 8.4, 12 imp, potential score 79).",
+          "reason": "Autonomous rank & CTR boost: Accelerating striking-distance query \"site:firstread.co.uk\" into Top 3."
+        },
+        {
+          "id": "act-striking-1796365952596-ys16",
+          "timestamp": "2026-12-04T06:32:32.596Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/movies123/",
+          "status": "success",
+          "details": "Pushed top striking-distance URL to Google Indexing API for query \"site:firstread.co.uk\" (pos 9.3, 11 imp, potential score 63).",
+          "reason": "Autonomous rank & CTR boost: Accelerating striking-distance query \"site:firstread.co.uk\" into Top 3."
+        },
+        {
+          "id": "act-striking-1796365952704-h5ax",
+          "timestamp": "2026-12-04T06:32:32.704Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/thehrwp/",
+          "status": "success",
+          "details": "Pushed top striking-distance URL to Google Indexing API for query \"site:firstread.co.uk\" (pos 10.0, 8 imp, potential score 40).",
+          "reason": "Autonomous rank & CTR boost: Accelerating striking-distance query \"site:firstread.co.uk\" into Top 3."
+        },
+        {
+          "id": "act-unindexed-recover-1796365957099",
+          "timestamp": "2026-12-04T06:32:37.099Z",
+          "actionType": "google_indexing_publish",
+          "target": "35 unindexed posts",
+          "status": "success",
+          "details": "Processed 35 unindexed posts from the backlog (301 remaining). URLs: https://firstread.co.uk/rico-nasty-tour-2026-dates-updates-guide/, https://firstread.co.uk/backpacking-advice-cwbiancavoyage/, https://firstread.co.uk/betechit-com-ai/...",
+          "reason": "Autonomous Google Indexing API submission to resolve \"Crawled - currently not indexed\" backlog."
+        }
+      ],
+      "alertsCount": 4,
+      "discoveryIssuesCount": 0,
+      "brandClicks": 4,
+      "brandImpressions": 170,
+      "homepageIndexed": true,
+      "clickDeficit": {
+        "estimatedLostClicksMonth": 619,
+        "highImpressionLowCtrQueriesCount": 10
+      },
+      "quotaBudget": {
+        "dailyLimit": 200,
+        "safetyBuffer": 10,
+        "maxSubmissionsAllowed": 190,
+        "allocatedTiers": {
+          "surgeBreakouts": 0,
+          "trappedReroutes": 2,
+          "strikingDistance": 7,
+          "backlogRecovery": 35
+        },
+        "totalSubmissionsExecuted": 16
+      },
+      "summary": "Completed autonomous cycle in 44432ms: Tracked 4 brand clicks (170 impressions). Homepage indexing verdict: PASS. Click deficit: ~619 lost clicks/mo across 10 low-CTR queries. Executed 26 action(s)."
+    },
     {
       "id": "exec-1796279512724",
       "startedAt": "2026-12-03T06:31:52.724Z",
@@ -6621,7 +6886,7 @@
     "durable": true,
     "provider": "github",
     "branch": "monitoring-history",
-    "sha": "f3e8562b645f8c65c582525141f0b9bd1c6a1de4",
-    "lastSyncAt": "2026-12-03T06:31:52.994Z"
+    "sha": "66429430b30fab0ead4e90a15184ec53b92984d3",
+    "lastSyncAt": "2026-12-04T06:31:53.002Z"
   }
 }
