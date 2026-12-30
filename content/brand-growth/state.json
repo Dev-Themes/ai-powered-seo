@@ -1,18 +1,18 @@
 {
   "status": "idle",
   "paused": false,
-  "lastRunAt": "2026-12-29T06:32:42.310Z",
+  "lastRunAt": "2026-12-30T06:32:36.945Z",
   "runningSince": null,
-  "nextScheduledRunAt": "2026-12-30T06:32:42.310Z",
+  "nextScheduledRunAt": "2026-12-31T06:32:36.946Z",
   "safeRetryCount": 0,
   "safeRetryLimit": 3,
   "latestReport": {
     "targetDomain": "https://firstread.co.uk/",
     "primaryBrandKeyword": "firstread",
-    "generatedAt": "2026-12-29T06:31:53.027Z",
+    "generatedAt": "2026-12-30T06:31:53.136Z",
     "dateRange": {
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-28"
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-29"
     },
     "exactBrand": null,
     "variations": [
@@ -97,114 +97,79 @@
         "query": "site:firstread.co.uk",
         "isExactBrand": false,
         "clicks": 0,
-        "impressions": 102,
+        "impressions": 42,
         "ctr": 0,
-        "position": 22.09,
+        "position": 21.98,
         "landingPages": [
           {
             "page": "https://firstread.co.uk/",
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 3,
             "ctr": 0,
             "position": 1
           },
           {
             "page": "https://firstread.co.uk/cartetach/",
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 3,
             "ctr": 0,
             "position": 2
           },
           {
             "page": "https://firstread.co.uk/cdiphone/",
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 3,
             "ctr": 0,
-            "position": 6
+            "position": 6.33
           },
           {
             "page": "https://firstread.co.uk/dihward/",
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 3,
             "ctr": 0,
-            "position": 3.2
+            "position": 3.67
           },
           {
             "page": "https://firstread.co.uk/jyokyo/",
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 3,
             "ctr": 0,
-            "position": 7
+            "position": 7.33
           },
           {
             "page": "https://firstread.co.uk/movies123/",
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 3,
             "ctr": 0,
-            "position": 9
+            "position": 9.33
           },
           {
             "page": "https://firstread.co.uk/onionplay/",
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 3,
             "ctr": 0,
-            "position": 8
-          },
-          {
-            "page": "https://firstread.co.uk/thehrwp/",
-            "clicks": 0,
-            "impressions": 5,
-            "ctr": 0,
-            "position": 10
+            "position": 8.33
           },
           {
             "page": "https://firstread.co.uk/totalsportek/",
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 3,
             "ctr": 0,
-            "position": 5
-          },
-          {
-            "page": "https://firstread.co.uk/echostreamhub/",
-            "clicks": 0,
-            "impressions": 4,
-            "ctr": 0,
-            "position": 4
+            "position": 5.33
           },
           {
             "page": "https://firstread.co.uk/baddiehub/",
             "clicks": 0,
             "impressions": 2,
             "ctr": 0,
-            "position": 18.5
+            "position": 3
           },
           {
-            "page": "https://firstread.co.uk/2408362119-2/",
+            "page": "https://firstread.co.uk/thehrwp/",
             "clicks": 0,
-            "impressions": 1,
+            "impressions": 2,
             "ctr": 0,
-            "position": 19
-          },
-          {
-            "page": "https://firstread.co.uk/acubi-style/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 37
-          },
-          {
-            "page": "https://firstread.co.uk/aneliz-aguilar/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 47
-          },
-          {
-            "page": "https://firstread.co.uk/arlene-litman/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 31
+            "position": 10
           },
           {
             "page": "https://firstread.co.uk/backpacking-advice-cwbiancavoyage/",
@@ -214,39 +179,11 @@
             "position": 73
           },
           {
-            "page": "https://firstread.co.uk/bayard-martensen/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 26
-          },
-          {
             "page": "https://firstread.co.uk/berkeley-hermes-roberts/",
             "clicks": 0,
             "impressions": 1,
             "ctr": 0,
             "position": 77
-          },
-          {
-            "page": "https://firstread.co.uk/billy-bernthal/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 44
-          },
-          {
-            "page": "https://firstread.co.uk/blooket-host/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 42
-          },
-          {
-            "page": "https://firstread.co.uk/classroom-10x/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 30
           },
           {
             "page": "https://firstread.co.uk/contact-us/",
@@ -256,95 +193,11 @@
             "position": 71
           },
           {
-            "page": "https://firstread.co.uk/devin-hervey/",
+            "page": "https://firstread.co.uk/echostreamhub/",
             "clicks": 0,
             "impressions": 1,
             "ctr": 0,
-            "position": 36
-          },
-          {
-            "page": "https://firstread.co.uk/erin-angle/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 24
-          },
-          {
-            "page": "https://firstread.co.uk/fangchanxiu-com/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 43
-          },
-          {
-            "page": "https://firstread.co.uk/fapello-su/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 38
-          },
-          {
-            "page": "https://firstread.co.uk/faroer-inseln/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 17
-          },
-          {
-            "page": "https://firstread.co.uk/fmybrainsout/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 11
-          },
-          {
-            "page": "https://firstread.co.uk/georgia-kreischer/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 46
-          },
-          {
-            "page": "https://firstread.co.uk/jalynn-elordi/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 48
-          },
-          {
-            "page": "https://firstread.co.uk/jordy-bahl/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 14
-          },
-          {
-            "page": "https://firstread.co.uk/katherine-sanborn/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 27
-          },
-          {
-            "page": "https://firstread.co.uk/katie-goodland/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 32
-          },
-          {
-            "page": "https://firstread.co.uk/katie-pavlich/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 13
-          },
-          {
-            "page": "https://firstread.co.uk/laurie-holmond/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 39
+            "position": 4
           },
           {
             "page": "https://firstread.co.uk/lil-wayne-kids/",
@@ -352,13 +205,6 @@
             "impressions": 1,
             "ctr": 0,
             "position": 74
-          },
-          {
-            "page": "https://firstread.co.uk/mac-racunala/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 28
           },
           {
             "page": "https://firstread.co.uk/monkey-app-leaks/",
@@ -375,55 +221,6 @@
             "position": 78
           },
           {
-            "page": "https://firstread.co.uk/nicole-bronish/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 29
-          },
-          {
-            "page": "https://firstread.co.uk/oliver-tress/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 40
-          },
-          {
-            "page": "https://firstread.co.uk/olympus-scanlation/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 49
-          },
-          {
-            "page": "https://firstread.co.uk/otelia-cox/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 21
-          },
-          {
-            "page": "https://firstread.co.uk/patrick-stewart/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 25
-          },
-          {
-            "page": "https://firstread.co.uk/quikernews-com/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 45
-          },
-          {
-            "page": "https://firstread.co.uk/rebecca-williamson/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 18
-          },
-          {
             "page": "https://firstread.co.uk/sarah-hadley-age/",
             "clicks": 0,
             "impressions": 1,
@@ -431,53 +228,11 @@
             "position": 75
           },
           {
-            "page": "https://firstread.co.uk/sarah-hadley/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 12
-          },
-          {
-            "page": "https://firstread.co.uk/sasha-fox/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 15
-          },
-          {
-            "page": "https://firstread.co.uk/schoology-alfa/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 35
-          },
-          {
-            "page": "https://firstread.co.uk/shayne-murphy/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 41
-          },
-          {
-            "page": "https://firstread.co.uk/sightwive-com/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 22
-          },
-          {
             "page": "https://firstread.co.uk/simpler-or-more-simple/",
             "clicks": 0,
             "impressions": 1,
             "ctr": 0,
             "position": 2
-          },
-          {
-            "page": "https://firstread.co.uk/snapjotz-com/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 20
           },
           {
             "page": "https://firstread.co.uk/tag/eporer/",
@@ -494,25 +249,11 @@
             "position": 1
           },
           {
-            "page": "https://firstread.co.uk/torchys-tacos/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 23
-          },
-          {
             "page": "https://firstread.co.uk/tulip-victoria-khaury/",
             "clicks": 0,
             "impressions": 1,
             "ctr": 0,
             "position": 80
-          },
-          {
-            "page": "https://firstread.co.uk/ukulele-history/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 16
           },
           {
             "page": "https://firstread.co.uk/upwork-promo-code/",
@@ -522,27 +263,20 @@
             "position": 79
           },
           {
-            "page": "https://firstread.co.uk/weakspurn-com/",
+            "page": "https://firstread.co.uk/vipleague/",
             "clicks": 0,
             "impressions": 1,
             "ctr": 0,
-            "position": 33
-          },
-          {
-            "page": "https://firstread.co.uk/yalla-shoot/",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 50
+            "position": 5
           }
         ]
       }
     ],
     "totalBrandedSummary": {
       "clicks": 0,
-      "impressions": 109,
+      "impressions": 49,
       "ctr": 0,
-      "averagePosition": 22.17
+      "averagePosition": 22.18
     },
     "comparison7d": {
       "clicks": {
@@ -553,11 +287,11 @@
         "trend": "stable"
       },
       "impressions": {
-        "current": 0,
+        "current": 10,
         "previous": 2,
-        "absoluteChange": -2,
-        "percentageChange": -100,
-        "trend": "declining"
+        "absoluteChange": 8,
+        "percentageChange": 400,
+        "trend": "improving"
       },
       "ctr": {
         "current": 0,
@@ -567,11 +301,11 @@
         "trend": "stable"
       },
       "position": {
-        "current": 0,
+        "current": 5.5,
         "previous": 1.5,
-        "absoluteChange": -1.5,
-        "percentageChange": -100,
-        "trend": "improving"
+        "absoluteChange": 4,
+        "percentageChange": 266.67,
+        "trend": "declining"
       }
     },
     "comparison28d": {
@@ -583,37 +317,49 @@
         "trend": "declining"
       },
       "impressions": {
-        "current": 109,
-        "previous": 100,
-        "absoluteChange": 9,
-        "percentageChange": 9,
-        "trend": "improving"
+        "current": 49,
+        "previous": 170,
+        "absoluteChange": -121,
+        "percentageChange": -71.18,
+        "trend": "declining"
       },
       "ctr": {
         "current": 0,
-        "previous": 0.04,
-        "absoluteChange": -0.04,
+        "previous": 0.0235,
+        "absoluteChange": -0.0235,
         "percentageChange": -100,
         "trend": "declining"
       },
       "position": {
-        "current": 22.17,
-        "previous": 5.92,
-        "absoluteChange": 16.25,
-        "percentageChange": 274.49,
+        "current": 22.18,
+        "previous": 11.63,
+        "absoluteChange": 10.55,
+        "percentageChange": 90.71,
         "trend": "declining"
       }
     },
     "homepagePerformance": {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 5,
       "ctr": 0,
-      "position": 1.57,
+      "position": 1.8,
       "isRankingNumberOne": false
     },
     "alerts": [
       {
-        "id": "alert-clicks-decline-1798525915446",
+        "id": "alert-imp-decline-1798612314033",
+        "severity": "critical",
+        "type": "declining_impressions",
+        "title": "Declining Brand Impressions",
+        "description": "Branded search impressions dropped 71.2% compared to the prior 28-day window (49 vs 170).",
+        "metric": "impressions",
+        "currentValue": 49,
+        "previousValue": 170,
+        "recommendation": "Verify homepage indexing status, sitemap freshness, and schema markup to restore brand search appearance.",
+        "detectedAt": "2026-12-30T06:31:54.033Z"
+      },
+      {
+        "id": "alert-clicks-decline-1798612314033",
         "severity": "critical",
         "type": "declining_clicks",
         "title": "Declining Brand Clicks",
@@ -622,22 +368,22 @@
         "currentValue": 0,
         "previousValue": 4,
         "recommendation": "Check whether third-party or sub-page results are cannibalising clicks away from the homepage.",
-        "detectedAt": "2026-12-29T06:31:55.446Z"
+        "detectedAt": "2026-12-30T06:31:54.033Z"
       },
       {
-        "id": "alert-pos-deterioration-1798525915446",
+        "id": "alert-pos-deterioration-1798612314033",
         "severity": "critical",
         "type": "ranking_deterioration",
         "title": "Brand Ranking Deterioration",
         "description": "Average branded search position is 22.2 (expected top position 1.0 - 2.0).",
         "metric": "position",
-        "currentValue": 22.17,
-        "previousValue": 5.92,
+        "currentValue": 22.18,
+        "previousValue": 11.63,
         "recommendation": "Inspect brand entity signals, homepage canonical declaration, and robots.txt accessibility.",
-        "detectedAt": "2026-12-29T06:31:55.446Z"
+        "detectedAt": "2026-12-30T06:31:54.033Z"
       },
       {
-        "id": "alert-low-ctr-1798525915446",
+        "id": "alert-low-ctr-1798612314033",
         "severity": "warning",
         "type": "low_ctr",
         "title": "Low Branded CTR",
@@ -645,18 +391,18 @@
         "metric": "ctr",
         "currentValue": "0.0%",
         "recommendation": "Review SERP snippet appearance in Google Search Console to confirm title and description relevance.",
-        "detectedAt": "2026-12-29T06:31:55.446Z"
+        "detectedAt": "2026-12-30T06:31:54.033Z"
       },
       {
-        "id": "alert-hp-visibility-1798525915446",
+        "id": "alert-hp-visibility-1798612314033",
         "severity": "warning",
         "type": "homepage_visibility",
         "title": "Homepage Not Ranking #1 for Brand",
-        "description": "FirstRead homepage average position for brand queries is 1.6. The root domain should hold position 1.0.",
+        "description": "FirstRead homepage average position for brand queries is 1.8. The root domain should hold position 1.0.",
         "metric": "homepage_position",
-        "currentValue": 1.57,
+        "currentValue": 1.8,
         "recommendation": "Ensure homepage has an unambiguous canonical tag and is verified via GSC URL Inspection.",
-        "detectedAt": "2026-12-29T06:31:55.446Z"
+        "detectedAt": "2026-12-30T06:31:54.033Z"
       }
     ],
     "topDomainQueries": [
@@ -664,9 +410,9 @@
         "query": "@rivenisnet",
         "page": "https://firstread.co.uk/",
         "clicks": 0,
-        "impressions": 1117,
+        "impressions": 1418,
         "ctr": 0,
-        "position": 9.376007162041182
+        "position": 9.232722143864597
       },
       {
         "query": "mollie benedict",
@@ -680,89 +426,9 @@
         "query": "start @rivenisnet",
         "page": "https://firstread.co.uk/",
         "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 9.666666666666666
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/",
-        "clicks": 0,
         "impressions": 5,
         "ctr": 0,
-        "position": 1
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/cartetach/",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 2
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/cdiphone/",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 6
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/dihward/",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 3.2
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/jyokyo/",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 7
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/movies123/",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 9
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/onionplay/",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 8
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/thehrwp/",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 10
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/totalsportek/",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 5
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/echostreamhub/",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 4
+        "position": 9.6
       },
       {
         "query": "aldine schoology",
@@ -779,6 +445,70 @@
         "impressions": 3,
         "ctr": 0,
         "position": 61.333333333333336
+      },
+      {
+        "query": "site:firstread.co.uk",
+        "page": "https://firstread.co.uk/",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 1
+      },
+      {
+        "query": "site:firstread.co.uk",
+        "page": "https://firstread.co.uk/cartetach/",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "query": "site:firstread.co.uk",
+        "page": "https://firstread.co.uk/cdiphone/",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 6.333333333333333
+      },
+      {
+        "query": "site:firstread.co.uk",
+        "page": "https://firstread.co.uk/dihward/",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 3.6666666666666665
+      },
+      {
+        "query": "site:firstread.co.uk",
+        "page": "https://firstread.co.uk/jyokyo/",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7.333333333333333
+      },
+      {
+        "query": "site:firstread.co.uk",
+        "page": "https://firstread.co.uk/movies123/",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 9.333333333333334
+      },
+      {
+        "query": "site:firstread.co.uk",
+        "page": "https://firstread.co.uk/onionplay/",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 8.333333333333332
+      },
+      {
+        "query": "site:firstread.co.uk",
+        "page": "https://firstread.co.uk/totalsportek/",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 5.333333333333333
       },
       {
         "query": "trey kulley majors",
@@ -829,6 +559,14 @@
         "position": 60.5
       },
       {
+        "query": "kristina dourif tanoue husband",
+        "page": "https://firstread.co.uk/kristina-dourif-tanoue/",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4.5
+      },
+      {
         "query": "otelia cox daughter",
         "page": "https://firstread.co.uk/otelia-cox/",
         "clicks": 0,
@@ -842,7 +580,15 @@
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
-        "position": 18.5
+        "position": 3
+      },
+      {
+        "query": "site:firstread.co.uk",
+        "page": "https://firstread.co.uk/thehrwp/",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10
       },
       {
         "query": "the big read",
@@ -989,14 +735,6 @@
         "position": 4
       },
       {
-        "query": "kristina dourif tanoue husband",
-        "page": "https://firstread.co.uk/kristina-dourif-tanoue/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 4
-      },
-      {
         "query": "leeann kreischer age",
         "page": "https://firstread.co.uk/leeann-kreischer/",
         "clicks": 0,
@@ -1027,14 +765,6 @@
         "impressions": 1,
         "ctr": 0,
         "position": 60
-      },
-      {
-        "query": "oinion play",
-        "page": "https://firstread.co.uk/onionplay/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 13
       },
       {
         "query": "onionplay.co.uk",
@@ -1134,51 +864,11 @@
       },
       {
         "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/2408362119-2/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 19
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/acubi-style/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 37
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/aneliz-aguilar/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 47
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/arlene-litman/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 31
-      },
-      {
-        "query": "site:firstread.co.uk",
         "page": "https://firstread.co.uk/backpacking-advice-cwbiancavoyage/",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 73
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/bayard-martensen/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 26
       },
       {
         "query": "site:firstread.co.uk",
@@ -1190,30 +880,6 @@
       },
       {
         "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/billy-bernthal/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 44
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/blooket-host/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 42
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/classroom-10x/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 30
-      },
-      {
-        "query": "site:firstread.co.uk",
         "page": "https://firstread.co.uk/contact-us/",
         "clicks": 0,
         "impressions": 1,
@@ -1222,107 +888,11 @@
       },
       {
         "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/devin-hervey/",
+        "page": "https://firstread.co.uk/echostreamhub/",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 36
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/erin-angle/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 24
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/fangchanxiu-com/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 43
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/fapello-su/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 38
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/faroer-inseln/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 17
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/fmybrainsout/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 11
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/georgia-kreischer/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 46
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/jalynn-elordi/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 48
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/jordy-bahl/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 14
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/katherine-sanborn/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 27
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/katie-goodland/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 32
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/katie-pavlich/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 13
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/laurie-holmond/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 39
+        "position": 4
       },
       {
         "query": "site:firstread.co.uk",
@@ -1331,14 +901,6 @@
         "impressions": 1,
         "ctr": 0,
         "position": 74
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/mac-racunala/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 28
       },
       {
         "query": "site:firstread.co.uk",
@@ -1358,62 +920,6 @@
       },
       {
         "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/nicole-bronish/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 29
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/oliver-tress/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 40
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/olympus-scanlation/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 49
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/otelia-cox/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 21
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/patrick-stewart/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 25
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/quikernews-com/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 45
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/rebecca-williamson/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 18
-      },
-      {
-        "query": "site:firstread.co.uk",
         "page": "https://firstread.co.uk/sarah-hadley-age/",
         "clicks": 0,
         "impressions": 1,
@@ -1422,43 +928,147 @@
       },
       {
         "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/sarah-hadley/",
+        "page": "https://firstread.co.uk/simpler-or-more-simple/",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 12
+        "position": 2
       },
       {
         "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/sasha-fox/",
+        "page": "https://firstread.co.uk/tag/eporer/",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 15
+        "position": 72
       },
       {
         "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/schoology-alfa/",
+        "page": "https://firstread.co.uk/tate-mcrae-tour/",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 35
+        "position": 1
       },
       {
         "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/shayne-murphy/",
+        "page": "https://firstread.co.uk/tulip-victoria-khaury/",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 41
+        "position": 80
       },
       {
         "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/sightwive-com/",
+        "page": "https://firstread.co.uk/upwork-promo-code/",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 22
+        "position": 79
+      },
+      {
+        "query": "site:firstread.co.uk",
+        "page": "https://firstread.co.uk/vipleague/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "query": "tulip victoria khaury still alive",
+        "page": "https://firstread.co.uk/tulip-victoria-khaury/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "query": "upwork how to get connects for free",
+        "page": "https://firstread.co.uk/upwork-promo-code/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 80
+      },
+      {
+        "query": "vera farmiga net worth 2025",
+        "page": "https://firstread.co.uk/vera-farmiga-net-worth/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 24
+      },
+      {
+        "query": "west delta 143",
+        "page": "https://firstread.co.uk/delta-connection-dl3543-emergency-landing/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 77
+      },
+      {
+        "query": "what is the newest",
+        "page": "https://firstread.co.uk/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 96
+      },
+      {
+        "query": "when did nike elite backpack come out",
+        "page": "https://firstread.co.uk/nike-elite-backpack/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 78
+      },
+      {
+        "query": "will hawley partner",
+        "page": "https://firstread.co.uk/izzie-balmer-partner/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 13
+      },
+      {
+        "query": "zoe kravitz dad",
+        "page": "https://firstread.co.uk/zoe-kravitz-parents-lenny-kravitz-lisa-bonet-biography/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 79
+      },
+      {
+        "query": "zoe kravitz mother",
+        "page": "https://firstread.co.uk/zoe-kravitz-parents-lenny-kravitz-lisa-bonet-biography/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 97
+      },
+      {
+        "query": "zoe telford",
+        "page": "https://firstread.co.uk/zoe-telford/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 44
+      },
+      {
+        "query": "zoë kravitz parents",
+        "page": "https://firstread.co.uk/zoe-kravitz-parents-lenny-kravitz-lisa-bonet-biography/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 83
+      },
+      {
+        "query": "молли бенедикт",
+        "page": "https://firstread.co.uk/mollie-benedict/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 46
       }
     ],
     "strikingDistanceQueries": [
@@ -1466,9 +1076,9 @@
         "query": "@rivenisnet",
         "page": "https://firstread.co.uk/",
         "clicks": 0,
-        "impressions": 1117,
+        "impressions": 1418,
         "ctr": 0,
-        "position": 9.376007162041182
+        "position": 9.232722143864597
       },
       {
         "query": "mollie benedict",
@@ -1482,65 +1092,49 @@
         "query": "start @rivenisnet",
         "page": "https://firstread.co.uk/",
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 5,
         "ctr": 0,
-        "position": 9.666666666666666
+        "position": 9.6
       },
       {
         "query": "site:firstread.co.uk",
         "page": "https://firstread.co.uk/cdiphone/",
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 3,
         "ctr": 0,
-        "position": 6
+        "position": 6.333333333333333
       },
       {
         "query": "site:firstread.co.uk",
         "page": "https://firstread.co.uk/jyokyo/",
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 3,
         "ctr": 0,
-        "position": 7
+        "position": 7.333333333333333
       },
       {
         "query": "site:firstread.co.uk",
         "page": "https://firstread.co.uk/movies123/",
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 3,
         "ctr": 0,
-        "position": 9
+        "position": 9.333333333333334
       },
       {
         "query": "site:firstread.co.uk",
         "page": "https://firstread.co.uk/onionplay/",
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 3,
         "ctr": 0,
-        "position": 8
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/thehrwp/",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 10
+        "position": 8.333333333333332
       },
       {
         "query": "site:firstread.co.uk",
         "page": "https://firstread.co.uk/totalsportek/",
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 3,
         "ctr": 0,
-        "position": 5
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/echostreamhub/",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 4
+        "position": 5.333333333333333
       },
       {
         "query": "firstread.co.uk",
@@ -1549,6 +1143,22 @@
         "impressions": 2,
         "ctr": 0,
         "position": 4
+      },
+      {
+        "query": "kristina dourif tanoue husband",
+        "page": "https://firstread.co.uk/kristina-dourif-tanoue/",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 4.5
+      },
+      {
+        "query": "site:firstread.co.uk",
+        "page": "https://firstread.co.uk/thehrwp/",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10
       },
       {
         "query": "\"katie pavlich\" (address or home or house or office or kids or wife or husband or family) site:bsky.app",
@@ -1607,28 +1217,12 @@
         "position": 4
       },
       {
-        "query": "kristina dourif tanoue husband",
-        "page": "https://firstread.co.uk/kristina-dourif-tanoue/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 4
-      },
-      {
         "query": "leeann kreischer age",
         "page": "https://firstread.co.uk/leeann-kreischer/",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
         "position": 11
-      },
-      {
-        "query": "oinion play",
-        "page": "https://firstread.co.uk/onionplay/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 13
       },
       {
         "query": "onionplay.co.uk",
@@ -1648,43 +1242,19 @@
       },
       {
         "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/fmybrainsout/",
+        "page": "https://firstread.co.uk/echostreamhub/",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 11
+        "position": 4
       },
       {
         "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/jordy-bahl/",
+        "page": "https://firstread.co.uk/vipleague/",
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 14
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/katie-pavlich/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 13
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/sarah-hadley/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 12
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/sasha-fox/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 15
+        "position": 5
       },
       {
         "query": "will hawley partner",
@@ -1700,10 +1270,10 @@
         "query": "@rivenisnet",
         "page": "https://firstread.co.uk/",
         "clicks": 0,
-        "impressions": 1117,
+        "impressions": 1418,
         "ctr": 0,
-        "position": 9.376007162041182,
-        "clickPotentialScore": 6282
+        "position": 9.232722143864597,
+        "clickPotentialScore": 8178
       },
       {
         "query": "mollie benedict",
@@ -1715,84 +1285,30 @@
         "clickPotentialScore": 67
       },
       {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/totalsportek/",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 5,
-        "clickPotentialScore": 50
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/cdiphone/",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 6,
-        "clickPotentialScore": 45
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/jyokyo/",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 7,
-        "clickPotentialScore": 40
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/onionplay/",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 8,
-        "clickPotentialScore": 35
-      },
-      {
         "query": "start @rivenisnet",
         "page": "https://firstread.co.uk/",
         "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 9.666666666666666,
-        "clickPotentialScore": 32
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/movies123/",
-        "clicks": 0,
         "impressions": 5,
         "ctr": 0,
-        "position": 9,
-        "clickPotentialScore": 30
-      },
-      {
-        "query": "site:firstread.co.uk",
-        "page": "https://firstread.co.uk/thehrwp/",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 10,
-        "clickPotentialScore": 25
+        "position": 9.6,
+        "clickPotentialScore": 27
       }
     ],
     "homepageTrappedQueries": [
       {
         "query": "@rivenisnet",
-        "impressions": 1117,
+        "impressions": 1418,
         "clicks": 0,
         "ctr": 0,
-        "position": 9.376007162041182,
+        "position": 9.232722143864597,
         "currentUrl": "https://firstread.co.uk/"
       },
       {
         "query": "start @rivenisnet",
-        "impressions": 6,
+        "impressions": 5,
         "clicks": 0,
         "ctr": 0,
-        "position": 9.666666666666666,
+        "position": 9.6,
         "currentUrl": "https://firstread.co.uk/"
       },
       {
@@ -1832,13 +1348,13 @@
       {
         "query": "@rivenisnet",
         "page": "https://firstread.co.uk/",
-        "impressions": 1024,
-        "previousImpressions": 51,
-        "growthRatePct": 1908
+        "impressions": 1244,
+        "previousImpressions": 130,
+        "growthRatePct": 857
       }
     ],
     "clickDeficit": {
-      "estimatedLostClicksMonth": 170,
+      "estimatedLostClicksMonth": 215,
       "highImpressionLowCtrQueriesCount": 2
     },
     "snippetPacks": [
@@ -1851,7 +1367,7 @@
         "optimizedTitle": "Article: 2026 Guide & Updates - Firstread",
         "optimizedDescription": "Comprehensive overview and key facts about rivenisnet. Discover analysis, verified insights, and background details. Read the full article on FirstRead.",
         "faqSchemaJson": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"mainEntity\": [\n    {\n      \"@type\": \"Question\",\n      \"name\": \"What is rivenisnet?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"rivenisnet is covered comprehensively on FirstRead, featuring verified details, background context, and practical takeaways.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"How do I get started with rivenisnet?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Follow the step-by-step walkthrough in our full guide on FirstRead to easily get started with verified instructions.\"\n      }\n    }\n  ]\n}",
-        "estimatedClickLiftMonth": 144
+        "estimatedClickLiftMonth": 183
       },
       {
         "targetUrl": "https://firstread.co.uk/mollie-benedict/",
@@ -1905,33 +1421,33 @@
       "allocatedTiers": {
         "surgeBreakouts": 0,
         "trappedReroutes": 6,
-        "strikingDistance": 7,
+        "strikingDistance": 1,
         "backlogRecovery": 35
       },
-      "totalSubmissionsExecuted": 20
+      "totalSubmissionsExecuted": 13
     }
   },
   "latestGa4Correlation": {
     "period": {
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-28"
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-29"
     },
-    "totalOrganicSessions": 59,
-    "totalOrganicUsers": 58,
-    "totalOrganicPageviews": 84,
-    "averageEngagementRate": 0.4068,
+    "totalOrganicSessions": 60,
+    "totalOrganicUsers": 59,
+    "totalOrganicPageviews": 85,
+    "averageEngagementRate": 0.4,
     "homepageOrganicSessions": 1,
     "homepageShareOfOrganic": 1.7,
-    "nonHomepageOrganicSessions": 58,
+    "nonHomepageOrganicSessions": 59,
     "correlatedGscBrandClicks": 0,
     "brandToOrganicHomepageRatio": null,
     "landingPages": [
       {
         "landingPage": "/monkey-app-leaks",
-        "sessions": 31,
-        "pageviews": 38,
-        "users": 31,
-        "engagementRate": 0.3548,
+        "sessions": 32,
+        "pageviews": 39,
+        "users": 32,
+        "engagementRate": 0.3438,
         "isHomepage": false
       },
       {
@@ -2106,7 +1622,7 @@
   },
   "homepageInspection": {
     "url": "https://firstread.co.uk/",
-    "inspectedAt": "2026-12-29T06:32:00.976Z",
+    "inspectedAt": "2026-12-30T06:31:58.385Z",
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
     "robotsTxtState": "ALLOWED",
@@ -2124,7 +1640,7 @@
   "recentInspections": [
     {
       "url": "https://firstread.co.uk/",
-      "inspectedAt": "2026-12-29T06:32:00.976Z",
+      "inspectedAt": "2026-12-30T06:31:58.385Z",
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "robotsTxtState": "ALLOWED",
@@ -2141,7 +1657,7 @@
     },
     {
       "url": "https://firstread.co.uk/simpler-or-more-simple/",
-      "inspectedAt": "2026-12-29T06:32:07.404Z",
+      "inspectedAt": "2026-12-30T06:32:04.690Z",
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "robotsTxtState": "ALLOWED",
@@ -2158,23 +1674,20 @@
     },
     {
       "url": "https://firstread.co.uk/start-rivenisnet/",
-      "inspectedAt": "2026-12-29T06:32:14.135Z",
+      "inspectedAt": "2026-12-30T06:32:11.016Z",
       "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed",
+      "coverageState": "URL is unknown to Google",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "canonicalMatches": false,
-      "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
-      "isDiscoveredNotIndexed": true,
+      "isDiscoveredNotIndexed": false,
       "isCrawledNotIndexed": false,
-      "issues": [
-        "Google discovered URL but has not yet crawled/indexed it (backlog/budget)."
-      ]
+      "issues": []
     },
     {
       "url": "https://firstread.co.uk/backpacking-advice-cwbiancavoyage/",
-      "inspectedAt": "2026-12-29T06:32:20.934Z",
+      "inspectedAt": "2026-12-30T06:32:17.341Z",
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "robotsTxtState": "ALLOWED",
@@ -2191,7 +1704,7 @@
     },
     {
       "url": "https://firstread.co.uk/tate-mcrae-tour/",
-      "inspectedAt": "2026-12-29T06:32:27.288Z",
+      "inspectedAt": "2026-12-30T06:32:23.703Z",
       "verdict": "PASS",
       "coverageState": "Submitted and indexed",
       "robotsTxtState": "ALLOWED",
@@ -2247,6 +1760,244 @@
   },
   "discoveryIssues": [],
   "executionHistory": [
+    {
+      "id": "exec-1798612312773",
+      "startedAt": "2026-12-30T06:31:52.773Z",
+      "completedAt": "2026-12-30T06:32:36.945Z",
+      "durationMs": 44172,
+      "status": "success",
+      "actionsExecuted": [
+        {
+          "id": "act-latency-1798612315953",
+          "timestamp": "2026-12-30T06:31:55.953Z",
+          "actionType": "latency_audit",
+          "target": "https://firstread.co.uk/",
+          "status": "success",
+          "details": "Crawl response latency: 17ms (Optimal (<400ms) — Googlebot crawl budget prioritized). HTTP 200",
+          "reason": "Autonomous crawl budget latency check for Googlebot."
+        },
+        {
+          "id": "act-sitemap-reconcile-1798612317597",
+          "timestamp": "2026-12-30T06:31:57.597Z",
+          "actionType": "sitemap_audit",
+          "target": "https://firstread.co.uk/post-sitemap.xml",
+          "status": "failed",
+          "details": "Sitemap coverage: 40% (136/343 posts indexed). Missing: 207",
+          "reason": "Autonomous verification of XML sitemap sync against WordPress published posts."
+        },
+        {
+          "id": "act-index-pub-1798612318264",
+          "timestamp": "2026-12-30T06:31:58.264Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/",
+          "status": "success",
+          "details": "Google Indexing API accepted notification for \"https://firstread.co.uk/\" (URL_UPDATED).",
+          "reason": "Autonomous Google Indexing API notification to accelerate brand visibility for \"firstread\"."
+        },
+        {
+          "id": "act-sitemap-skip-1798612318264",
+          "timestamp": "2026-12-30T06:31:58.027Z",
+          "actionType": "sitemap_submit",
+          "target": "https://firstread.co.uk/sitemap_index.xml",
+          "status": "skipped",
+          "details": "Sitemap already submitted and active in GSC with no reported errors; repeated submission omitted to prevent API spam.",
+          "reason": "No sitemap changes detected."
+        },
+        {
+          "id": "act-ping-1798612318363",
+          "timestamp": "2026-12-30T06:31:58.363Z",
+          "actionType": "sitemap_ping",
+          "target": "https://firstread.co.uk/sitemap_index.xml",
+          "status": "success",
+          "details": "Google sitemap ping endpoint is retired by Google (HTTP 404); sitemap is actively managed via Google Search Console API.",
+          "reason": "Autonomous crawler ping for updated sitemap."
+        },
+        {
+          "id": "act-schema-1798612318385",
+          "timestamp": "2026-12-30T06:31:58.385Z",
+          "actionType": "audit_schema",
+          "target": "https://firstread.co.uk/",
+          "status": "success",
+          "details": "Brand schema verified: Organization (Firstread), WebSite, and SearchAction intact.",
+          "reason": "Autonomous verification of brand knowledge graph schema for \"firstread\"."
+        },
+        {
+          "id": "act-inspect-1798612324549-xvh0",
+          "timestamp": "2026-12-30T06:32:04.549Z",
+          "actionType": "inspect_homepage",
+          "target": "https://firstread.co.uk/",
+          "status": "success",
+          "details": "Google Inspection: verdict=PASS, state=\"Submitted and indexed\", robots=ALLOWED",
+          "reason": "Autonomous URL indexing inspection."
+        },
+        {
+          "id": "act-index-pub-1798612324690-poeg",
+          "timestamp": "2026-12-30T06:32:04.690Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/simpler-or-more-simple/",
+          "status": "success",
+          "details": "Google Indexing API accepted notification for \"https://firstread.co.uk/simpler-or-more-simple/\" (URL_UPDATED).",
+          "reason": "Automated Google Indexing API notification to accelerate search visibility for recent article."
+        },
+        {
+          "id": "act-inspect-1798612330828-ratj",
+          "timestamp": "2026-12-30T06:32:10.829Z",
+          "actionType": "inspect_url",
+          "target": "https://firstread.co.uk/simpler-or-more-simple/",
+          "status": "success",
+          "details": "Google Inspection: verdict=PASS, state=\"Submitted and indexed\", robots=ALLOWED",
+          "reason": "Autonomous URL indexing inspection."
+        },
+        {
+          "id": "act-index-pub-1798612331016-pcqn",
+          "timestamp": "2026-12-30T06:32:11.016Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/start-rivenisnet/",
+          "status": "success",
+          "details": "Google Indexing API accepted notification for \"https://firstread.co.uk/start-rivenisnet/\" (URL_UPDATED).",
+          "reason": "Automated Google Indexing API notification to accelerate search visibility for recent article."
+        },
+        {
+          "id": "act-inspect-1798612337155-c5ci",
+          "timestamp": "2026-12-30T06:32:17.155Z",
+          "actionType": "inspect_url",
+          "target": "https://firstread.co.uk/start-rivenisnet/",
+          "status": "success",
+          "details": "Google Inspection: verdict=NEUTRAL, state=\"URL is unknown to Google\", robots=ROBOTS_TXT_STATE_UNSPECIFIED",
+          "reason": "Autonomous URL indexing inspection."
+        },
+        {
+          "id": "act-index-pub-1798612337341-8wdl",
+          "timestamp": "2026-12-30T06:32:17.341Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/backpacking-advice-cwbiancavoyage/",
+          "status": "success",
+          "details": "Google Indexing API accepted notification for \"https://firstread.co.uk/backpacking-advice-cwbiancavoyage/\" (URL_UPDATED).",
+          "reason": "Automated Google Indexing API notification to accelerate search visibility for recent article."
+        },
+        {
+          "id": "act-inspect-1798612343533-yeyj",
+          "timestamp": "2026-12-30T06:32:23.533Z",
+          "actionType": "inspect_url",
+          "target": "https://firstread.co.uk/backpacking-advice-cwbiancavoyage/",
+          "status": "success",
+          "details": "Google Inspection: verdict=PASS, state=\"Submitted and indexed\", robots=ALLOWED",
+          "reason": "Autonomous URL indexing inspection."
+        },
+        {
+          "id": "act-index-pub-1798612343703-kxqq",
+          "timestamp": "2026-12-30T06:32:23.703Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/tate-mcrae-tour/",
+          "status": "success",
+          "details": "Google Indexing API accepted notification for \"https://firstread.co.uk/tate-mcrae-tour/\" (URL_UPDATED).",
+          "reason": "Automated Google Indexing API notification to accelerate search visibility for recent article."
+        },
+        {
+          "id": "act-inspect-1798612349839-ikrz",
+          "timestamp": "2026-12-30T06:32:29.839Z",
+          "actionType": "inspect_url",
+          "target": "https://firstread.co.uk/tate-mcrae-tour/",
+          "status": "success",
+          "details": "Google Inspection: verdict=PASS, state=\"Submitted and indexed\", robots=ALLOWED",
+          "reason": "Autonomous URL indexing inspection."
+        },
+        {
+          "id": "act-reroute-1798612351825-fn5o",
+          "timestamp": "2026-12-30T06:32:31.825Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/start-rivenisnet/",
+          "status": "success",
+          "details": "Auto-matched query to dedicated article. Pushed https://firstread.co.uk/start-rivenisnet/ to Google Indexing API to replace homepage snippet.",
+          "reason": "Autonomous CTR boost: Rerouting query \"@rivenisnet\" (1418 imp) from homepage to dedicated article."
+        },
+        {
+          "id": "act-reroute-1798612351825-lvbb",
+          "timestamp": "2026-12-30T06:32:31.825Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/start-rivenisnet/",
+          "status": "success",
+          "details": "Auto-matched query to dedicated article. Pushed https://firstread.co.uk/start-rivenisnet/ to Google Indexing API to replace homepage snippet.",
+          "reason": "Autonomous CTR boost: Rerouting query \"start @rivenisnet\" (5 imp) from homepage to dedicated article."
+        },
+        {
+          "id": "act-reroute-1798612351825-hfi2",
+          "timestamp": "2026-12-30T06:32:31.825Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/which-sarah-j-maas-series-to-read-first/",
+          "status": "success",
+          "details": "Auto-matched query to dedicated article. Pushed https://firstread.co.uk/which-sarah-j-maas-series-to-read-first/ to Google Indexing API to replace homepage snippet.",
+          "reason": "Autonomous CTR boost: Rerouting query \"the big read\" (2 imp) from homepage to dedicated article."
+        },
+        {
+          "id": "act-reroute-1798612351825-vkxp",
+          "timestamp": "2026-12-30T06:32:31.825Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/start-rivenisnet/",
+          "status": "success",
+          "details": "Auto-matched query to dedicated article. Pushed https://firstread.co.uk/start-rivenisnet/ to Google Indexing API to replace homepage snippet.",
+          "reason": "Autonomous CTR boost: Rerouting query \"// rivenisnet\" (1 imp) from homepage to dedicated article."
+        },
+        {
+          "id": "act-reroute-1798612351825-h7l3",
+          "timestamp": "2026-12-30T06:32:31.825Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/how-can-first-time-buyers-navigate-the-uk-property-market-successfully/",
+          "status": "success",
+          "details": "Auto-matched query to dedicated article. Pushed https://firstread.co.uk/how-can-first-time-buyers-navigate-the-uk-property-market-successfully/ to Google Indexing API to replace homepage snippet.",
+          "reason": "Autonomous CTR boost: Rerouting query \"first given\" (1 imp) from homepage to dedicated article."
+        },
+        {
+          "id": "act-reroute-1798612351825-39ze",
+          "timestamp": "2026-12-30T06:32:31.825Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/what-is-clickup/",
+          "status": "success",
+          "details": "Auto-matched query to dedicated article. Pushed https://firstread.co.uk/what-is-clickup/ to Google Indexing API to replace homepage snippet.",
+          "reason": "Autonomous CTR boost: Rerouting query \"what is the newest\" (1 imp) from homepage to dedicated article."
+        },
+        {
+          "id": "act-striking-1798612351907-nhwo",
+          "timestamp": "2026-12-30T06:32:31.907Z",
+          "actionType": "google_indexing_publish",
+          "target": "https://firstread.co.uk/mollie-benedict/",
+          "status": "success",
+          "details": "Pushed top striking-distance URL to Google Indexing API for query \"mollie benedict\" (pos 9.4, 12 imp, potential score 67).",
+          "reason": "Autonomous rank & CTR boost: Accelerating striking-distance query \"mollie benedict\" into Top 3."
+        },
+        {
+          "id": "act-unindexed-recover-1798612356945",
+          "timestamp": "2026-12-30T06:32:36.945Z",
+          "actionType": "google_indexing_publish",
+          "target": "35 unindexed posts",
+          "status": "success",
+          "details": "Processed 35 unindexed posts from the backlog (301 remaining). URLs: https://firstread.co.uk/rico-nasty-tour-2026-dates-updates-guide/, https://firstread.co.uk/backpacking-advice-cwbiancavoyage/, https://firstread.co.uk/betechit-com-ai/...",
+          "reason": "Autonomous Google Indexing API submission to resolve \"Crawled - currently not indexed\" backlog."
+        }
+      ],
+      "alertsCount": 5,
+      "discoveryIssuesCount": 0,
+      "brandClicks": 0,
+      "brandImpressions": 49,
+      "homepageIndexed": true,
+      "clickDeficit": {
+        "estimatedLostClicksMonth": 215,
+        "highImpressionLowCtrQueriesCount": 2
+      },
+      "quotaBudget": {
+        "dailyLimit": 200,
+        "safetyBuffer": 10,
+        "maxSubmissionsAllowed": 190,
+        "allocatedTiers": {
+          "surgeBreakouts": 0,
+          "trappedReroutes": 6,
+          "strikingDistance": 1,
+          "backlogRecovery": 35
+        },
+        "totalSubmissionsExecuted": 13
+      },
+      "summary": "Completed autonomous cycle in 44172ms: Tracked 0 brand clicks (49 impressions). Homepage indexing verdict: PASS. Click deficit: ~215 lost clicks/mo across 2 low-CTR queries. Executed 23 action(s)."
+    },
     {
       "id": "exec-1798525912715",
       "startedAt": "2026-12-29T06:31:52.715Z",
@@ -13666,100 +13417,13 @@
       "brandImpressions": 559,
       "homepageIndexed": true,
       "summary": "Completed autonomous cycle in 28798ms: Tracked 228 brand clicks (559 impressions). Homepage indexing verdict: PASS. Executed 8 action(s)."
-    },
-    {
-      "id": "exec-1794724312811",
-      "startedAt": "2026-11-15T06:31:52.811Z",
-      "completedAt": "2026-11-15T06:32:23.838Z",
-      "durationMs": 31027,
-      "status": "warning",
-      "actionsExecuted": [
-        {
-          "id": "act-index-pub-1794724318315",
-          "timestamp": "2026-11-15T06:31:58.315Z",
-          "actionType": "google_indexing_publish",
-          "target": "https://firstread.co.uk/",
-          "status": "skipped",
-          "details": "Google Indexing API requires Owner verification; operating in Search Console Full-user mode via autonomous sitemap submissions.",
-          "reason": "Autonomous Google Indexing API notification to accelerate brand visibility for \"firstread\"."
-        },
-        {
-          "id": "act-sitemap-skip-1794724318315",
-          "timestamp": "2026-11-15T06:31:58.137Z",
-          "actionType": "sitemap_submit",
-          "target": "https://firstread.co.uk/sitemap_index.xml",
-          "status": "skipped",
-          "details": "Autonomous sitemap submission paused: Service account has Viewer/Restricted permissions in GSC. Autonomous submission requires Full permission in Search Console > Settings > Users & permissions.",
-          "reason": "Service account lacks GSC Full write permission. Awaiting client authorization."
-        },
-        {
-          "id": "act-ping-1794724318407",
-          "timestamp": "2026-11-15T06:31:58.407Z",
-          "actionType": "sitemap_ping",
-          "target": "https://firstread.co.uk/sitemap_index.xml",
-          "status": "skipped",
-          "details": "Google Sitemap Ping returned HTTP 404.",
-          "reason": "Autonomous crawler ping for updated sitemap."
-        },
-        {
-          "id": "act-schema-1794724318438",
-          "timestamp": "2026-11-15T06:31:58.438Z",
-          "actionType": "audit_schema",
-          "target": "https://firstread.co.uk/",
-          "status": "success",
-          "details": "Brand schema verified: Organization (Firstread), WebSite, and SearchAction intact.",
-          "reason": "Autonomous verification of brand knowledge graph schema for \"firstread\"."
-        },
-        {
-          "id": "act-inspect-1794724324625-4l29",
-          "timestamp": "2026-11-15T06:32:04.625Z",
-          "actionType": "inspect_homepage",
-          "target": "https://firstread.co.uk/",
-          "status": "success",
-          "details": "Google Inspection: verdict=PASS, state=\"Submitted and indexed\", robots=ALLOWED",
-          "reason": "Autonomous URL indexing inspection."
-        },
-        {
-          "id": "act-inspect-1794724331029-mrmn",
-          "timestamp": "2026-11-15T06:32:11.030Z",
-          "actionType": "inspect_url",
-          "target": "https://firstread.co.uk/about-us/",
-          "status": "success",
-          "details": "Google Inspection: verdict=PASS, state=\"Submitted and indexed\", robots=ALLOWED",
-          "reason": "Autonomous URL indexing inspection."
-        },
-        {
-          "id": "act-inspect-1794724337625-lum1",
-          "timestamp": "2026-11-15T06:32:17.625Z",
-          "actionType": "inspect_url",
-          "target": "https://firstread.co.uk/contact-us/",
-          "status": "success",
-          "details": "Google Inspection: verdict=PASS, state=\"Submitted and indexed\", robots=ALLOWED",
-          "reason": "Autonomous URL indexing inspection."
-        },
-        {
-          "id": "act-inspect-1794724343838-lrps",
-          "timestamp": "2026-11-15T06:32:23.838Z",
-          "actionType": "inspect_url",
-          "target": "https://firstread.co.uk/category/news/",
-          "status": "success",
-          "details": "Google Inspection: verdict=PASS, state=\"Submitted and indexed\", robots=ALLOWED",
-          "reason": "Autonomous URL indexing inspection."
-        }
-      ],
-      "alertsCount": 3,
-      "discoveryIssuesCount": 0,
-      "brandClicks": 228,
-      "brandImpressions": 559,
-      "homepageIndexed": true,
-      "summary": "Completed autonomous cycle in 31027ms: Tracked 228 brand clicks (559 impressions). Homepage indexing verdict: PASS. Executed 8 action(s)."
     }
   ],
   "storageStatus": {
     "durable": true,
     "provider": "github",
     "branch": "monitoring-history",
-    "sha": "af0e656ea326da7e3215194e782c7e7519c41c59",
-    "lastSyncAt": "2026-12-29T06:31:53.004Z"
+    "sha": "8662e8af6da082de5bce5be7c39ed5bf62459819",
+    "lastSyncAt": "2026-12-30T06:31:53.115Z"
   }
 }
